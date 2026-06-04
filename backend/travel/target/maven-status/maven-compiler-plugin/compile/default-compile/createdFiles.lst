@@ -1,0 +1,5 @@
+com/travel/service/DestinationService.class
+com/travel/TravelApplication.class
+com/travel/model/Destination.class
+com/travel/controller/TripController.class
+com/travel/controller/DestinationController.class
